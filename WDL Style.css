@@ -1,0 +1,585 @@
+/* Overall page style */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #efebe0;
+  color: #241d17;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Top banner style */
+header {
+  background-color: #1e2421;
+  color: #f7f3e8;
+  text-align: center;
+  padding: 48px 20px;
+  border-bottom: 5px solid #b89452;
+}
+
+/* Main heading style */
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* Tagline style */
+.subtitle {
+  font-style: italic;
+  color: #d8c7a3;
+  margin-top: 8px;
+}
+
+/* Centered content area */
+main {
+  max-width: 920px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+/* Back link spacing */
+.back-link {
+  margin: 0 0 20px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Back link appearance */
+.back-link a {
+  color: #3d2c1e;
+  text-decoration: none;
+  border-bottom: 1px solid #b89452;
+}
+
+/* Back link hover */
+.back-link a:hover {
+  color: #b89452;
+}
+
+/* Section heading style */
+h2 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 1.4rem;
+  color: #3d2c1e;
+  border-bottom: 2px solid #b89452;
+  padding-bottom: 8px;
+  margin-bottom: 22px;
+}
+
+/* Information box style */
+.concept {
+  background-color: #faf7f0;
+  border: 2px solid #c9b99b;
+  padding: 24px 28px;
+  margin-bottom: 35px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* Responsive card grid */
+.museum-list,
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* Museum card style */
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: #faf7f0;
+  border: 3px double #b89452;
+  padding: 22px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+/* Lift card on hover */
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Card heading style */
+.card h3,
+.feature h3 {
+  margin-top: 0;
+  color: #1e2421;
+  border-left: 4px solid #b89452;
+  padding-left: 10px;
+}
+
+/* Stretch card text */
+.card p {
+  flex-grow: 1;
+}
+
+/* Button style */
+.btn {
+  display: inline-block;
+  align-self: center;
+  margin-top: 12px;
+  padding: 9px 18px;
+  background-color: #1e2421;
+  color: #f7f3e8;
+  text-decoration: none;
+  border: 1px solid #b89452;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Button hover colors */
+.btn:hover {
+  background-color: #b89452;
+  color: #1e2421;
+}
+
+/* Section bottom spacing */
+.museums,
+.features {
+  margin-bottom: 35px;
+}
+
+/* Feature box style */
+.feature {
+  background-color: #faf7f0;
+  border: 2px solid #c9b99b;
+  padding: 22px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* Remove extra spacing */
+.feature p {
+  margin-bottom: 0;
+}
+
+/* Two column layout */
+.visitor-info dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  align-items: baseline;
+  gap: 12px 28px;
+  margin: 0;
+}
+
+/* Information label style */
+.visitor-info dt {
+  font-weight: bold;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #3d2c1e;
+}
+
+/* Reset detail spacing */
+.visitor-info dd {
+  margin: 0;
+}
+
+/* Small screen layout */
+@media (max-width: 520px) {
+  /* Single column layout */
+  .visitor-info dl {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  /* Space between entries */
+  .visitor-info dd {
+    margin-bottom: 12px;
+  }
+}
+
+/* Facts list spacing */
+.facts {
+  margin: 16px 0 0;
+  padding-left: 20px;
+}
+
+/* Gap between facts */
+.facts li {
+  margin-bottom: 6px;
+}
+
+/* Exhibit card grid */
+.exhibit-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+/* Exhibit card style */
+.exhibit {
+  margin: 0;
+  background-color: #faf7f0;
+  border: 3px double #b89452;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Exhibit image size */
+.exhibit img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  background-color: #d8c7a3;
+}
+
+/* Show full image */
+.exhibit img.contain {
+  object-fit: contain;
+}
+
+/* Caption padding */
+.exhibit figcaption {
+  padding: 18px 20px 20px;
+}
+
+/* Exhibit title style */
+.exhibit h3 {
+  margin: 0 0 8px;
+  color: #1e2421;
+  border-left: 4px solid #b89452;
+  padding-left: 10px;
+}
+
+/* Exhibit text spacing */
+.exhibit p {
+  margin: 0;
+}
+
+/* Image credit style */
+.exhibit .src {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #5a4a3a;
+}
+
+/* Licence note style */
+.credit {
+  margin: 24px 0 35px;
+  text-align: center;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #5a4a3a;
+}
+
+/* Page footer style */
+footer {
+  text-align: center;
+  padding: 24px 20px;
+  background-color: #1e2421;
+  color: #d8c7a3;
+  border-top: 5px solid #b89452;
+  font-size: 0.9rem;
+}
+
+/* Remove paragraph margin */
+footer p {
+  margin: 0;
+}
+
+/* Navigation bar layout */
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  padding: 10px;
+  background: #1e2421;
+  border-bottom: 1px solid #b89452;
+}
+
+/* Navigation item style */
+.site-nav a,
+.site-nav button {
+  color: #f7f3e8;
+  font: inherit;
+  text-decoration: none;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+/* Highlight current page */
+.site-nav a[aria-current] {
+  border-bottom: 2px solid #b89452;
+}
+
+/* Theme button border */
+#theme {
+  border: 1px solid #b89452;
+  padding: 0 10px;
+}
+
+/* Previous next layout */
+.pager {
+  display: flex;
+  justify-content: space-between;
+  margin: 24px 0;
+}
+
+/* Pager link color */
+.pager a {
+  color: inherit;
+}
+
+/* Keyboard focus outline */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+img:focus-visible {
+  outline: 3px solid #d9822b;
+  outline-offset: 3px;
+}
+
+/* Input field style */
+#search,
+#feedback input,
+#feedback textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 9px;
+  font: inherit;
+  border: 1px solid #8a7a5c;
+  background: #fff;
+  color: #241d17;
+}
+
+/* Search box spacing */
+#search {
+  margin-bottom: 20px;
+}
+
+/* Form label spacing */
+#feedback label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+/* Hide filtered cards */
+.card[hidden] {
+  display: none;
+}
+
+/* Timeline side line */
+.timeline {
+  list-style: none;
+  padding: 0 0 0 20px;
+  border-left: 3px solid #b89452;
+}
+
+/* Timeline entry spacing */
+.timeline li {
+  margin-bottom: 12px;
+}
+
+/* Date on top */
+.timeline strong {
+  display: block;
+}
+
+/* Zoom cursor */
+.exhibit img {
+  cursor: zoom-in;
+}
+
+/* Image popup box */
+dialog {
+  max-width: min(900px, 92vw);
+  border: 3px double #b89452;
+  background: #1e2421;
+  color: #f7f3e8;
+  text-align: center;
+}
+
+/* Popup image size */
+dialog img {
+  max-width: 100%;
+  max-height: 70vh;
+}
+
+/* Dim popup background */
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+/* Dark page colors */
+[data-theme=dark] body {
+  background: #141816;
+  color: #e9e2d2;
+}
+
+/* Dark box background */
+[data-theme=dark] :is(.concept, .card, .exhibit, .feature) {
+  background: #1e2421;
+}
+
+/* Dark heading colors */
+[data-theme=dark] :is(h2, h3, dt, .src, .credit, .back-link a) {
+  color: #e3cd9b;
+}
+
+/* Dark button border */
+[data-theme=dark] .btn {
+  border-color: #d8c7a3;
+}
+
+/* Credit link color */
+.exhibit .src a {
+  color: inherit;
+}
+
+/* Small screen header */
+@media (max-width: 520px) {
+  /* Reduce banner padding */
+  header {
+    padding: 24px 16px;
+  }
+
+  /* Smaller heading text */
+  header h1 {
+    font-size: 1.6rem;
+    line-height: 1.25;
+    letter-spacing: 1px;
+  }
+}
+
+/* Inherit link color */
+footer a,
+.concept a {
+  color: inherit;
+}
+
+/* Dropdown title style */
+.era summary {
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin: 14px 0;
+}
+
+/* Date and event columns */
+.master li {
+  display: grid;
+  grid-template-columns: 9.5em 1fr;
+  gap: 12px;
+}
+
+/* Small screen timeline */
+@media (max-width: 520px) {
+  /* Stack date and event */
+  .master li {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+/* Button font and cursor */
+.btn,
+dialog button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Popup close button */
+dialog button {
+  padding: 9px 22px;
+  margin-bottom: 4px;
+  background: #1e2421;
+  color: #f7f3e8;
+  border: 1px solid #b89452;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Close button hover */
+dialog button:hover {
+  background: #b89452;
+  color: #1e2421;
+}
+
+/* Close button focus */
+dialog button:focus-visible {
+  outline: 2px solid #d8c7a3;
+}
+
+/* Background photo container */
+.stage {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Content above photos */
+.stage main {
+  position: relative;
+}
+
+/* Full background layer */
+.backdrop {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Tilted photo style */
+.backdrop img {
+  position: absolute;
+  top: var(--t);
+  width: 280px;
+  height: 210px;
+  object-fit: cover;
+  transform: rotate(var(--r));
+  border: 8px solid #faf7f0;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+  filter: sepia(0.3);
+  opacity: 0.6;
+}
+
+/* Left photo position */
+.backdrop .l {
+  left: max(-60px, calc(50% - 650px + var(--o)));
+}
+
+/* Right photo position */
+.backdrop .r {
+  right: max(-60px, calc(50% - 650px + var(--o)));
+}
+
+/* Readable heading background */
+.museums > h2,
+.features > h2 {
+  background: #faf7f0;
+  padding: 10px;
+}
+
+/* Dim photos in dark */
+[data-theme=dark] .backdrop img {
+  border-color: #3a423e;
+  opacity: 0.35;
+}
+
+/* Dark heading background */
+[data-theme=dark] :is(.museums, .features) > h2 {
+  background: #1e2421;
+}
+
+/* Medium screen photos */
+@media (max-width: 700px) {
+  /* Smaller background photos */
+  .backdrop img {
+    width: 160px;
+    height: 120px;
+    border-width: 5px;
+  }
+}

@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<!-- Document root -->
+<html lang="en">
+  <!-- Page metadata -->
+  <head>
+    <!-- Text encoding -->
+    <meta charset="UTF-8"/>
+    <!-- Mobile screen scaling -->
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <!-- Browser tab title -->
+    <title>
+      The Virtual Museum of India
+    </title>
+    <!-- Search engine summary -->
+    <meta content="Preserving India's History &amp; Heritage in the Digital Age" name="description"/>
+    <!-- Browser tab icon -->
+    <link href="Favicon.png" rel="icon" type="image/png"/>
+    <!-- Load JavaScript file -->
+    <script src="WDL Script.js">
+    </script>
+    <!-- Load stylesheet -->
+    <link href="WDL Style.css" rel="stylesheet"/>
+  </head>
+  <!-- Visible page content -->
+  <body>
+    <!-- Main navigation bar -->
+    <nav aria-label="Main" class="site-nav">
+      <!-- Current page: Home -->
+      <a aria-current="page" href="WDL Index.html">
+        Home
+      </a>
+      <!-- Ancient page link -->
+      <a href="Ancient Civilizations.html">
+        Ancient
+      </a>
+      <!-- Art page link -->
+      <a href="Classical Art Gallery.html">
+        Art
+      </a>
+      <!-- Arms page link -->
+      <a href="Armaments Defence Tools.html">
+        Arms
+      </a>
+      <!-- Royal page link -->
+      <a href="Ceremonial Royal Pieces.html">
+        Royal
+      </a>
+      <!-- Maps page link -->
+      <a href="Maps Exploration.html">
+        Maps
+      </a>
+      <!-- Science page link -->
+      <a href="Science Inventions.html">
+        Science
+      </a>
+      <!-- Dark mode toggle -->
+      <button id="theme" type="button">
+        Dark mode
+      </button>
+    </nav>
+    <!-- Page banner -->
+    <header>
+      <!-- Main page heading -->
+      <h1>
+        The Virtual Museum of India
+      </h1>
+      <!-- Tagline below heading -->
+      <p class="subtitle">
+        Preserving India's History &amp; Heritage in the Digital Age
+      </p>
+    </header>
+    <!-- Background and content wrapper -->
+    <div class="stage">
+      <!-- Decorative background photos -->
+      <div aria-hidden="true" class="backdrop">
+        <!-- Dholavira photo -->
+        <img alt="" class="l" loading="lazy" src="Dholavira, Gujarat.jpg" style="--t:1%;--r:-7deg;--o:0px"/>
+        <!-- Mysore Palace photo -->
+        <img alt="" class="r" loading="lazy" src="Mysore Palace by Morning.jpg" style="--t:6%;--r:6deg;--o:10px"/>
+        <!-- Ajanta Caves photo -->
+        <img alt="" class="l" loading="lazy" src="Ajanta Caves, Maharashtra.jpg" style="--t:15%;--r:5deg;--o:40px"/>
+        <!-- Hawa Mahal photo -->
+        <img alt="" class="r" loading="lazy" src="Hawa Mahal, Jaipur.jpg" style="--t:23%;--r:-8deg;--o:-10px"/>
+        <!-- Amber Fort photo -->
+        <img alt="" class="l" loading="lazy" src="Amber Fort.jpg" style="--t:33%;--r:-4deg;--o:-20px"/>
+        <!-- Rennell map photo -->
+        <img alt="" class="r" loading="lazy" src="Rennells Map of Hindoostan.jpg" style="--t:43%;--r:7deg;--o:30px"/>
+        <!-- Sindhudurg Fort photo -->
+        <img alt="" class="l" loading="lazy" src="Sindhudurg Sea Fort.jpg" style="--t:54%;--r:8deg;--o:20px"/>
+        <!-- Iron Pillar photo -->
+        <img alt="" class="r" loading="lazy" src="The Iron Pillar of Delhi.jpg" style="--t:65%;--r:-5deg;--o:0px"/>
+        <!-- Mehrangarh Fort photo -->
+        <img alt="" class="l" loading="lazy" src="Mehrangarh, Jodhpur.jpg" style="--t:77%;--r:-6deg;--o:30px"/>
+        <!-- Vikram lander photo -->
+        <img alt="" class="r" loading="lazy" src="Vikram on the Moon.jpg" style="--t:88%;--r:5deg;--o:10px"/>
+      </div>
+      <!-- Main content area -->
+      <main>
+        <!-- About section -->
+        <section class="concept">
+          <!-- About heading -->
+          <h2>
+            About This Concept
+          </h2>
+          <!-- Introductory paragraph -->
+          <p>
+            A virtual museum is an online gallery that brings historical artifacts, artwork, and
+            cultural stories to anyone with an internet connection. Created by our 4-member team,
+            this portal connects six curated wings so visitors can explore India's heritage, from
+            the Indus Valley cities to the space age, from home.
+          </p>
+        </section>
+        <!-- Museum wings section -->
+        <section class="museums">
+          <!-- Explore Our Museums heading -->
+          <h2>
+            Explore Our Museums
+          </h2>
+          <!-- Museum search box -->
+          <input aria-label="Search the wings" id="search" placeholder="Search the wings, e.g. rocket" type="search"/>
+          <!-- No results message -->
+          <p hidden="" id="none">
+            No wing matches. Try another word.
+          </p>
+          <!-- Museum card grid -->
+          <div class="museum-list">
+            <!-- Ancient wing card -->
+            <div class="card">
+              <!-- Card title -->
+              <h3>
+                1. Ancient Civilizations of India
+              </h3>
+              <!-- Card description -->
+              <p>
+                Planned cities, water reservoirs, and busy ports&mdash;India's Indus Valley story
+                begins here.
+              </p>
+              <!-- Enter museum button -->
+              <a class="btn" data-k="indus harappa lothal dholavira maurya ashoka lion dancing girl pashupati seal" href="Ancient Civilizations.html">
+                Enter Museum
+              </a>
+            </div>
+            <!-- Art wing card -->
+            <div class="card">
+              <!-- Card title -->
+              <h3>
+                2. Classical Indian Art
+              </h3>
+              <!-- Card description -->
+              <p>
+                Cave sanctuaries, sculpted gods, and temple art that shaped India's visual
+                tradition.
+              </p>
+              <!-- Enter museum button -->
+              <a class="btn" data-k="ajanta nataraja badami cave sculpture mural" href="Classical Art Gallery.html">
+                Enter Museum
+              </a>
+            </div>
+            <!-- Arms wing card -->
+            <div class="card">
+              <!-- Card title -->
+              <h3>
+                3. Arms and Defence of India
+              </h3>
+              <!-- Card description -->
+              <p>
+                Mysore&rsquo;s iron-cased rockets, Maratha forts and Rajput strongholds.
+              </p>
+              <!-- Enter museum button -->
+              <a class="btn" data-k="mysore tipu rocket wootz sword steel maratha shivaji raigad sindhudurg rajput chittorgarh fort" href="Armaments Defence Tools.html">
+                Enter Museum
+              </a>
+            </div>
+            <!-- Royal wing card -->
+            <div class="card">
+              <!-- Card title -->
+              <h3>
+                4. Royal and Ceremonial India
+              </h3>
+              <!-- Card description -->
+              <p>
+                Palaces, thrones, and treasures from the courts of India's rulers.
+              </p>
+              <!-- Enter museum button -->
+              <a class="btn" data-k="mysore palace dasara peacock throne mughal rajput amber mehrangarh hawa mahal" href="Ceremonial Royal Pieces.html">
+                Enter Museum
+              </a>
+            </div>
+            <!-- Maps wing card -->
+            <div class="card">
+              <!-- Card title -->
+              <h3>
+                5. Maps and Exploration of India
+              </h3>
+              <!-- Card description -->
+              <p>
+                From Rennell's chart of Hindoostan to the Great Trigonometrical
+                Survey&mdash;measuring a subcontinent.
+              </p>
+              <!-- Enter museum button -->
+              <a class="btn" data-k="rennell survey everest chola sikdar baseline" href="Maps Exploration.html">
+                Enter Museum
+              </a>
+            </div>
+            <!-- Science wing card -->
+            <div class="card">
+              <!-- Card title -->
+              <h3>
+                6. Science and Inventions of India
+              </h3>
+              <!-- Card description -->
+              <p>
+                Rust-resistant iron, zero as a number, and a Moon landing near the south pole.
+              </p>
+              <!-- Enter museum button -->
+              <a class="btn" data-k="zero aryabhata iron pillar chandrayaan isro sushruta vikram moon" href="Science Inventions.html">
+                Enter Museum
+              </a>
+            </div>
+          </div>
+        </section>
+        <!-- Master timeline section -->
+        <section class="concept" id="timeline">
+          <!-- Master timeline heading -->
+          <h2>
+            Master Timeline of India
+          </h2>
+          <!-- Introductory paragraph -->
+          <p>
+            Key years, oldest first. Underlined events open the related museum.
+          </p>
+          <!-- Ancient era dropdown -->
+          <details class="era" open="">
+            <!-- Dropdown heading -->
+            <summary>
+              Ancient India
+            </summary>
+            <!-- Timeline list -->
+            <ol class="timeline master">
+              <!-- 3300 BCE entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  c. 3300 BCE
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Ancient museum -->
+                  <a href="Ancient Civilizations.html">
+                    Indus Valley Civilisation begins
+                  </a>
+                </span>
+              </li>
+              <!-- 2600 BCE entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  c. 2600 BCE
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Ancient museum -->
+                  <a href="Ancient Civilizations.html">
+                    Planned Indus cities flourish
+                  </a>
+                </span>
+              </li>
+              <!-- 1500 BCE entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  c. 1500 BCE
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Vedic period begins
+                </span>
+              </li>
+              <!-- 5th century BCE entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  c. 5th century BCE
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Time of the Buddha and Mahavira
+                </span>
+              </li>
+              <!-- 326 BCE entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  326 BCE
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Alexander&rsquo;s campaign reaches India
+                </span>
+              </li>
+              <!-- 322 BCE entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  c. 322 BCE
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Chandragupta Maurya founds the Maurya Empire
+                </span>
+              </li>
+              <!-- 261 BCE entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  c. 261 BCE
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Ancient museum -->
+                  <a href="Ancient Civilizations.html">
+                    Kalinga War, after which Ashoka embraces Buddhism
+                  </a>
+                </span>
+              </li>
+              <!-- 320 CE entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  c. 320 CE
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Gupta Empire rises
+                </span>
+              </li>
+              <!-- 499 CE entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  499 CE
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Science museum -->
+                  <a href="Science Inventions.html">
+                    Aryabhata writes the Aryabhatiya
+                  </a>
+                </span>
+              </li>
+            </ol>
+          </details>
+          <!-- Medieval era dropdown -->
+          <details class="era" open="">
+            <!-- Dropdown heading -->
+            <summary>
+              Medieval India
+            </summary>
+            <!-- Timeline list -->
+            <ol class="timeline master">
+              <!-- 606 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  606
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Harsha&rsquo;s reign begins
+                </span>
+              </li>
+              <!-- 628 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  628
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Science museum -->
+                  <a href="Science Inventions.html">
+                    Brahmagupta sets rules for zero
+                  </a>
+                </span>
+              </li>
+              <!-- 1025 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  c. 1025
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Maps museum -->
+                  <a href="Maps Exploration.html">
+                    Rajendra Chola&rsquo;s naval expedition to Srivijaya
+                  </a>
+                </span>
+              </li>
+              <!-- 1206 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1206
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Delhi Sultanate is established
+                </span>
+              </li>
+              <!-- 1336 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1336
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Vijayanagara Empire is founded
+                </span>
+              </li>
+              <!-- 1498 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1498
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Maps museum -->
+                  <a href="Maps Exploration.html">
+                    Vasco da Gama reaches Calicut
+                  </a>
+                </span>
+              </li>
+              <!-- 1526 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1526
+                </strong>
+                <!-- Event description -->
+                <span>
+                  First Battle of Panipat; Mughal rule begins
+                </span>
+              </li>
+              <!-- 1674 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1674
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Arms museum -->
+                  <a href="Armaments Defence Tools.html">
+                    Shivaji is crowned Chhatrapati at Raigad
+                  </a>
+                </span>
+              </li>
+            </ol>
+          </details>
+          <!-- Colonial era dropdown -->
+          <details class="era" open="">
+            <!-- Dropdown heading -->
+            <summary>
+              Colonial rule and the freedom struggle
+            </summary>
+            <!-- Timeline list -->
+            <ol class="timeline master">
+              <!-- 1739 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1739
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Royal museum -->
+                  <a href="Ceremonial Royal Pieces.html">
+                    Nader Shah sacks Delhi and takes the Peacock Throne
+                  </a>
+                </span>
+              </li>
+              <!-- 1757 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1757
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Battle of Plassey
+                </span>
+              </li>
+              <!-- 1780 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1780
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Arms museum -->
+                  <a href="Armaments Defence Tools.html">
+                    Battle of Pollilur
+                  </a>
+                </span>
+              </li>
+              <!-- 1799 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1799
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Arms museum -->
+                  <a href="Armaments Defence Tools.html">
+                    Fall of Srirangapatna
+                  </a>
+                </span>
+              </li>
+              <!-- 1802 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1802
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Maps museum -->
+                  <a href="Maps Exploration.html">
+                    Great Trigonometrical Survey begins
+                  </a>
+                </span>
+              </li>
+              <!-- 1857 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1857
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Revolt of 1857
+                </span>
+              </li>
+              <!-- 1858 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1858
+                </strong>
+                <!-- Event description -->
+                <span>
+                  British Crown takes over from the East India Company
+                </span>
+              </li>
+              <!-- 1885 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1885
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Indian National Congress is founded
+                </span>
+              </li>
+              <!-- 1905 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1905
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Partition of Bengal
+                </span>
+              </li>
+              <!-- 1919 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1919
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Jallianwala Bagh massacre
+                </span>
+              </li>
+              <!-- 1930 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1930
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Salt March
+                </span>
+              </li>
+              <!-- 1942 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1942
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Quit India Movement
+                </span>
+              </li>
+            </ol>
+          </details>
+          <!-- Independence era dropdown -->
+          <details class="era" open="">
+            <!-- Dropdown heading -->
+            <summary>
+              Independent India
+            </summary>
+            <!-- Timeline list -->
+            <ol class="timeline master">
+              <!-- 1947 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1947
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Independence and Partition
+                </span>
+              </li>
+              <!-- 1950 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1950
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Constitution takes effect; India becomes a republic
+                </span>
+              </li>
+              <!-- 1951–52 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1951&ndash;52
+                </strong>
+                <!-- Event description -->
+                <span>
+                  First general election
+                </span>
+              </li>
+              <!-- 1971 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1971
+                </strong>
+                <!-- Event description -->
+                <span>
+                  War with Pakistan; Bangladesh is born
+                </span>
+              </li>
+              <!-- 1974 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1974
+                </strong>
+                <!-- Event description -->
+                <span>
+                  First nuclear test at Pokhran
+                </span>
+              </li>
+              <!-- 1975 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1975
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Aryabhata, India&rsquo;s first satellite; Emergency declared (until 1977)
+                </span>
+              </li>
+              <!-- 1991 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1991
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Economic liberalisation
+                </span>
+              </li>
+              <!-- 1998 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  1998
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Pokhran-II nuclear tests
+                </span>
+              </li>
+              <!-- 2008 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  2008
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Chandrayaan-1 goes to the Moon
+                </span>
+              </li>
+              <!-- 2014 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  2014
+                </strong>
+                <!-- Event description -->
+                <span>
+                  Mangalyaan reaches Mars orbit
+                </span>
+              </li>
+              <!-- 2023 entry -->
+              <li>
+                <!-- Date label -->
+                <strong>
+                  2023
+                </strong>
+                <!-- Event description -->
+                <span>
+                  <!-- Opens Science museum -->
+                  <a href="Science Inventions.html">
+                    Chandrayaan-3 lands near the Moon&rsquo;s south pole
+                  </a>
+                </span>
+              </li>
+            </ol>
+          </details>
+        </section>
+        <!-- Reasons to visit -->
+        <section class="features">
+          <!-- Why Visit Online heading -->
+          <h2>
+            Why Visit Online?
+          </h2>
+          <!-- Feature box grid -->
+          <div class="feature-list">
+            <!-- Feature box -->
+            <div class="feature">
+              <!-- Feature title -->
+              <h3>
+                Open to Everyone
+              </h3>
+              <!-- Feature description -->
+              <p>
+                No tickets, queues, or travel. If you have a connection, you have a seat in the
+                gallery.
+              </p>
+            </div>
+            <!-- Feature box -->
+            <div class="feature">
+              <!-- Feature title -->
+              <h3>
+                At Your Own Pace
+              </h3>
+              <!-- Feature description -->
+              <p>
+                Linger over a single exhibit or move through every wing. The museum never closes.
+              </p>
+            </div>
+            <!-- Feature box -->
+            <div class="feature">
+              <!-- Feature title -->
+              <h3>
+                History, Preserved
+              </h3>
+              <!-- Feature description -->
+              <p>
+                Fragile artifacts and artworks stay safe, while their stories stay within reach.
+              </p>
+            </div>
+          </div>
+        </section>
+        <!-- Visitor information section -->
+        <section class="concept visitor-info">
+          <!-- Visitor Information heading -->
+          <h2>
+            Visitor Information
+          </h2>
+          <!-- Visitor information list -->
+          <dl>
+            <!-- Hours label -->
+            <dt>
+              Hours
+            </dt>
+            <!-- Hours details -->
+            <dd>
+              Open 24 hours, every day.
+            </dd>
+            <!-- Admission label -->
+            <dt>
+              Admission
+            </dt>
+            <!-- Admission details -->
+            <dd>
+              Free for all visitors.
+            </dd>
+            <!-- Location label -->
+            <dt>
+              Location
+            </dt>
+            <!-- Location details -->
+            <dd>
+              Anywhere with an internet connection.
+            </dd>
+            <!-- Start Here label -->
+            <dt>
+              Start Here
+            </dt>
+            <!-- Start Here details -->
+            <dd>
+              Begin with Ancient Civilizations and follow the wings in order, or jump straight to whichever interests you.
+            </dd>
+          </dl>
+        </section>
+        <!-- Feedback section -->
+        <section class="concept">
+          <!-- Feedback heading -->
+          <h2>
+            Feedback
+          </h2>
+          <!-- Feedback form -->
+          <form id="feedback">
+            <!-- Name field label -->
+            <label>
+              Name
+              <!-- Name input box -->
+              <input minlength="2" name="name" required=""/>
+            </label>
+            <!-- Email field label -->
+            <label>
+              Email
+              <!-- Email input box -->
+              <input name="email" required="" type="email"/>
+            </label>
+            <!-- Message field label -->
+            <label>
+              Message
+              <!-- Message input box -->
+              <textarea minlength="10" name="message" required="" rows="4"></textarea>
+            </label>
+            <!-- Form submit button -->
+            <button class="btn">
+              Check and submit
+            </button>
+            <!-- Form status message -->
+            <p id="status" role="status">
+            </p>
+          </form>
+        </section>
+      </main>
+    </div>
+    <!-- Page footer -->
+    <footer>
+      <!-- Copyright line -->
+      <p>
+        &copy; 2026 Virtual Museum Project &bull; Group of 4 Members &bull;
+        <!-- Sources page link -->
+        <a href="Sources.html">
+          Sources
+        </a>
+      </p>
+      <!-- Background photo note -->
+      <p>
+        Background photos also appear, with links to their credits, in the museum wings.
+      </p>
+    </footer>
+  </body>
+</html>
